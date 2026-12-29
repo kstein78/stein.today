@@ -50,10 +50,10 @@ export const jobs: Job[] = [
     years: '07.2025 — 10.2026',
     org: 'ADSBase',
     t: {
-      ru: { role: 'Chief of Account Departments', text: 'Медиагруппа в сфере аффилиат-маркетинга.' },
-      en: { role: 'Chief of Account Departments', text: 'An affiliate marketing media group.' },
-      sr: { role: 'Chief of Account Departments', text: 'Medijska grupa u oblasti affiliate marketinga.' },
-      de: { role: 'Chief of Account Departments', text: 'Mediengruppe im Affiliate-Marketing.' },
+      ru: { org: 'ADSBase (с августа 2026 года — GIV Media)', role: 'Chief of Account Departments', text: 'Медиагруппа в сфере аффилиат-маркетинга.' },
+      en: { org: 'ADSBase (renamed GIV Media in August 2026)', role: 'Chief of Account Departments', text: 'An affiliate marketing media group.' },
+      sr: { org: 'ADSBase (od avgusta 2026. GIV Media)', role: 'Chief of Account Departments', text: 'Medijska grupa u oblasti affiliate marketinga.' },
+      de: { org: 'ADSBase (seit August 2026 GIV Media)', role: 'Chief of Account Departments', text: 'Mediengruppe im Affiliate-Marketing.' },
     },
   },
   {
