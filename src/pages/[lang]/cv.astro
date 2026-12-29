@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import Formats from '../../components/Formats.astro';
 import Contacts from '../../components/Contacts.astro';
 import { ui, LANGS, jobs, earlier, education, languages, type Lang } from '../../data/content';
 export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang } })); }
@@ -20,7 +21,10 @@ const c = t.cv;
     <div class="actions no-print"><button class="btn" type="button" onclick="window.print()">{c.print}</button></div>
 
     <h2>{c.strengths}</h2>
-    <ul class="plain">{c.strengthsList.map((s) => <li>{s}</li>)}</ul>
+    <ul class="plain">{c.strengthsList.map((s) => <li><strong>{s.strong}</strong> {s.text}</li>)}</ul>
+
+    <h2>{t.formats.title}</h2>
+    <Formats lang={lang} />
 
     <h2>{c.experience}</h2>
     <ol class="timeline">

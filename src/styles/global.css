@@ -248,3 +248,8 @@ a:hover { color: var(--bermet); text-decoration-color: currentColor; }
 .consent .btn { border-color: var(--paper); color: var(--paper); padding: 0.55rem 1rem; }
 .consent .btn.primary { background: var(--paper); color: var(--ink); }
 .consent .btn.primary:hover { background: #fff; color: var(--bermet); border-color: #fff; }
+
+.formats-intro { margin: 0 0 1rem; max-width: 40em; }
+.formats-list { padding-left: 1.1rem; margin: 0 0 1rem; max-width: 40em; }
+.formats-list li { margin-bottom: 0.6rem; }
+.formats-pilot { margin: 0; max-width: 40em; }
