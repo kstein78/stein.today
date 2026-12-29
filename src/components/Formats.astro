@@ -1,0 +1,11 @@
+---
+// Блок «Как со мной работать»: штат / проект / партнёрство. Общий для главной и резюме.
+import { ui, type Lang } from '../data/content';
+interface Props { lang: Lang }
+const f = ui[Astro.props.lang].formats;
+---
+<p class="formats-intro">{f.intro}</p>
+<ul class="formats-list">
+  {f.items.map((i) => <li><strong>{i.title}.</strong> {i.text}</li>)}
+</ul>
+<p class="formats-pilot">{f.pilot}</p>

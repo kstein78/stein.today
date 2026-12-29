@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import Portrait from '../../components/Portrait.astro';
 import Symbol from '../../components/Symbol.astro';
 import Row from '../../components/Row.astro';
+import Formats from '../../components/Formats.astro';
 import Contacts from '../../components/Contacts.astro';
 import { ui, LANGS, jobs, itemsBy, type Lang, type Status } from '../../data/content';
 
@@ -18,7 +19,7 @@ const topJobs = jobs.filter((j) => !j.cvOnly).slice(0, 4);
       <div>
         <h1>{t.name}</h1>
         <p class="alt">{t.nameAlt}</p>
-        <p class="lead">{t.lead}</p>
+        <p class="lead"><strong>{t.leadStrong}</strong> {t.lead}</p>
         <p class="lead2">{t.leadSecond}</p>
         <div class="actions">
           <a class="btn primary" href={`/${lang}/cv/`}>{t.ctaCv}</a>
@@ -26,6 +27,11 @@ const topJobs = jobs.filter((j) => !j.cvOnly).slice(0, 4);
         </div>
       </div>
       <Portrait lang={lang} />
+    </section>
+
+    <section class="section formats" id="formats">
+      <header><h2>{t.formats.title}</h2></header>
+      <div><Formats lang={lang} /></div>
     </section>
 
     <section class="section help" id="help">
