@@ -163,8 +163,9 @@ export const earlier: Record<Lang, [string, string][]> = {
     ['2010 — 2012', 'Создал редакцию Радио КП в Екатеринбурге и руководил ею; в 2011 году она стала лучшим подразделением. В 2012 году возглавил федеральную редакцию Радио КП в Москве.'],
     ['2006 — 2010', 'Одесса: работа и учёба в брендинговом агентстве MOTTO. Запустил, редактировал и поддерживал сайт общественного объединения, разработал его фирменный стиль и брендинг. Запустил сайт историка Марка Солонина.'],
     ['1998, 2000 — 2006', 'Радио: работал на разных должностях — от ведущего эфира, автора радиопрограмм и звукорежиссёра до руководителя продакшн-студии группы из пяти радиостанций и одного телеканала.'],
+    ['1999 — 2000', 'Продюсировал рок-группу и был её директором.'],
     ['1998 — 2000', 'Основал и вёл туристическое агентство.'],
-    ['1995 — 1997', 'Начинал рок-диджеем в ночных клубах.'],
+    ['1995 — 1999', 'Был диджеем в ночных клубах, организовывал дискотеки и вечеринки.'],
     ['1995 — 1996', 'ОАО «Свердловэнерго»: инженер-программист 2-й категории и переводчик технической литературы на внедрении SAP R/3, параллельно с учёбой в УПИ.'],
   ],
   en: [
@@ -173,8 +174,9 @@ export const earlier: Record<Lang, [string, string][]> = {
     ['2010 — 2012', 'Built and ran the Radio KP newsroom in Yekaterinburg, which became the best unit in 2011. In 2012 headed the national Radio KP newsroom in Moscow.'],
     ['2006 — 2010', 'Odesa: worked and studied at the MOTTO branding agency. Launched, edited and maintained the website of a civic association and created its visual identity and branding. Launched the website of historian Mark Solonin.'],
     ['1998, 2000 — 2006', 'Radio: worked in many roles, from on-air host, radio programme author and sound engineer to head of the production studio for a group of five radio stations and one TV channel.'],
+    ['1999 — 2000', 'Produced and managed a rock band.'],
     ['1998 — 2000', 'Founded and ran a travel agency.'],
-    ['1995 — 1997', 'Started out as a rock DJ in nightclubs.'],
+    ['1995 — 1999', 'DJ in nightclubs; organised club nights and parties.'],
     ['1995 — 1996', 'Sverdlovenergo: software engineer (2nd grade) and translator of technical documentation for the SAP R/3 rollout, while studying at UPI.'],
   ],
   sr: [
@@ -183,8 +185,9 @@ export const earlier: Record<Lang, [string, string][]> = {
     ['2010 — 2012', 'Osnovao i vodio redakciju Radija KP u Jekaterinburgu, koja je 2011. postala najbolja jedinica. Godine 2012. preuzeo saveznu redakciju Radija KP u Moskvi.'],
     ['2006 — 2010', 'Odesa: rad i učenje u agenciji za brending MOTTO. Pokrenuo, uređivao i održavao sajt jednog udruženja građana i osmislio njegov vizuelni identitet i brending. Pokrenuo sajt istoričara Marka Solonjina.'],
     ['1998, 2000 — 2006', 'Radio: radio na različitim pozicijama — od voditelja programa, autora radio emisija i ton-majstora do rukovodioca produkcijskog studija grupe od pet radio stanica i jednog TV kanala.'],
+    ['1999 — 2000', 'Producent i menadžer jedne rok grupe.'],
     ['1998 — 2000', 'Osnovao i vodio turističku agenciju.'],
-    ['1995 — 1997', 'Počeo kao rok didžej u noćnim klubovima.'],
+    ['1995 — 1999', 'Didžej u noćnim klubovima, organizovao diskoteke i žurke.'],
     ['1995 — 1996', 'Sverdlovenergo: inženjer-programer druge kategorije i prevodilac tehničke literature na uvođenju sistema SAP R/3, uporedo sa studijama na UPI.'],
   ],
   de: [
@@ -193,8 +196,9 @@ export const earlier: Record<Lang, [string, string][]> = {
     ['2010 — 2012', 'Aufbau und Leitung der Redaktion von Radio KP in Jekaterinburg, 2011 die beste Einheit. 2012 Leitung der föderalen Redaktion von Radio KP in Moskau.'],
     ['2006 — 2010', 'Odessa: Arbeit und Weiterbildung in der Branding-Agentur MOTTO. Website einer Bürgervereinigung gestartet, redaktionell betreut und gepflegt sowie ihr Corporate Design und Branding entwickelt. Website des Historikers Mark Solonin gestartet.'],
     ['1998, 2000 — 2006', 'Radio: verschiedene Positionen, vom Moderator, Autor von Radiosendungen und Tontechniker bis zum Leiter des Produktionsstudios einer Gruppe von fünf Radiosendern und einem TV-Sender.'],
+    ['1999 — 2000', 'Produzent und Manager einer Rockband.'],
     ['1998 — 2000', 'Gründung und Leitung eines Reisebüros.'],
-    ['1995 — 1997', 'Angefangen als Rock-DJ in Nachtclubs.'],
+    ['1995 — 1999', 'DJ in Nachtclubs, Organisation von Diskoabenden und Partys.'],
     ['1995 — 1996', 'Sverdlovenergo: Softwareingenieur (2. Kategorie) und Übersetzer technischer Dokumentation bei der Einführung von SAP R/3, parallel zum Studium am UPI.'],
   ],
 };
